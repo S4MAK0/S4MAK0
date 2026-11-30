@@ -14,6 +14,6 @@
 <img width="52" height="18" alt="kzi493" src="https://github.com/user-attachments/assets/e1a74d02-8755-4333-8993-fc89dc03224e" />
 <img width="63" height="18" alt="sj7ot6" src="https://github.com/user-attachments/assets/7bbd23da-6caa-4682-9458-e147d1e29266" />
 
-  <img width="45" align="absmiddle" src="https://img.glittergfx.com/gifs/mini/KqE-yoyocici-it-is-so-cute-awesome.gif
-More at glittergfx.com" /> &nbsp;&nbsp; <sub>✩⁺˚ <b>Heaven</b> knows that I <i>long</i> for you, &nbsp;&nbsp;&nbsp;&nbsp; <b>Every night,</b> <i>every night.</i> ˚⁺✩</sub>
+  <img width="50" height="50" alt="369195adsuu9rgnl" src="https://github.com/user-attachments/assets/787ad09e-5b24-493f-8c8c-78215682cf04" />
+ &nbsp;&nbsp; <sub>✩⁺˚ <b>Heaven</b> knows that I <i>long</i> for you, &nbsp;&nbsp;&nbsp;&nbsp; <b>Every night,</b> <i>every night.</i> ˚⁺✩</sub>
 </div>
