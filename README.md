@@ -1,4 +1,3 @@
-<img width="52" height="18" alt="88abfu" src="https://github.com/user-attachments/assets/81710263-c751-41ed-8466-1af573c78e78" />
 <div align="center">
   ‧₊ ᨦ ꒰𝐒4𝐌𝐀𝐊0꒱ ꒦꒷
   <br><br>
