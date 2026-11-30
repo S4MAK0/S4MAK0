@@ -7,4 +7,8 @@
   -
  <br><br>
   <sub>✩⁺˚ <b>Heaven</b> knows that I <i>long</i> for you, &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <b>Every night,</b> <i>every night.</i> ˚⁺✩</sub>
+<br><br>
 
+  <img width="220" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3Nm5lMWJ0aGQ3NDgycjZoYmV6bXFtZTloNDZrZm4yYW1zNWFhOWlnZSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/fcBAmYQxwVZm5O0FHf/giphy.gif" />
+
+</div>
