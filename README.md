@@ -15,5 +15,7 @@
 <img width="63" height="18" alt="sj7ot6" src="https://github.com/user-attachments/assets/7bbd23da-6caa-4682-9458-e147d1e29266" />
 <br><br>
     
-<img height="40" alt="916863c919165c049a254acdf2e4753e" src="https://github.com/user-attachments/assets/07852e94-6351-4493-8a2d-68843040ca91" />  &nbsp;&nbsp; <sub>✩⁺˚ <b>Heaven</b> knows that I <i>long</i> for you, &nbsp;&nbsp;&nbsp;&nbsp; <b>Every night,</b> <i>every night.</i> ˚⁺✩</sub>
-</div>
+ <img width="38" align="absmiddle" src="https://github.com/user-attachments/assets/b3b4e7cf-d938-4309-8f3a-b98fefbd8e21" />  &nbsp; <sub>✩⁺˚ <b>Heaven</b> knows that I <i>long</i> for you,</sub>
+  <br>
+  <sub><b>Every night,</b> <i>every night.</i> ˚⁺✩</sub>
+
