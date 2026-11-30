@@ -2,7 +2,7 @@
   ‧₊ ᨦ ꒰𝐒4𝐌𝐀𝐊0꒱ ꒦꒷
   <br><br>
   
- <img width="260" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3dWM0eWd4Mnk2cnZreDhsdHl4Z201bHA0azNzbndndGpkN2dkc2Q0NiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/AjPcjSNDk81rj4CyZW/giphy.gif" />
+<img width="260" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3dWM0eWd4Mnk2cnZreDhsdHl4Z201bHA0azNzbndndGpkN2dkc2Q0NiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/AjPcjSNDk81rj4CyZW/giphy.gif" />
 
   <sub>✩⁺˚ <b>Heaven</b> knows that I <i>long</i> for you, &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <b>Every night,</b> <i>every night.</i> ˚⁺✩</sub>
 <br><br>
