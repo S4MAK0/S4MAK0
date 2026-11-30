@@ -1,5 +1,5 @@
 <div align="center">
-  ‧₊ ᨦ ꒰𝐒4𝐌𝐀𝐊0꒱ ꒦꒷
+    <h3>꒰১ 𝑺𝑨𝑴𝑨𝑲𝑶 ໒꒱ </h3>
   <br><br>
 
  <img height="220" alt="sam wilson _ the falcon _ captain america _ mcu" src="https://github.com/user-attachments/assets/7d877103-03f4-4169-9796-f24c0a694550" />
