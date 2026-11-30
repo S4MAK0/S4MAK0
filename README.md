@@ -6,7 +6,7 @@
 <img height="220" alt="Anthony Mackie as Sam Wilson in The Falcon and The Winter Soldier!" src="https://github.com/user-attachments/assets/1d90c9ee-d390-444b-aaaa-652692ab17c2" />
 <br><br>
   <div align="center">
-  𝘀𝗵𝗲/𝗵𝗲𝗿
+ ｓｈｅ/ｈｅｒ
 <br><br>
     
 <img width="48" height="18" alt="m3tbly" src="https://github.com/user-attachments/assets/a7fa8096-673f-48ad-8f58-893b88708251" />
