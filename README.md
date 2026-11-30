@@ -2,7 +2,7 @@
   ‧₊ ᨦ ꒰𝐒4𝐌𝐀𝐊0꒱ ꒦꒷
   <br><br>
   
- <img width="260" src="[https://giphy.com](https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3dnhibGNkZmwwejZlanVpa3RyZzFlZXF4bDBmaHNyM3ZkM3dyMWZ6NSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/igUdbP92dzh5BEfO3X/giphy.gif)" />
+ <img width="260" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3dnhibGNkZmwwejZlanVpa3RyZzFlZXF4bDBmaHNyM3ZkM3dyMWZ6NSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/igUdbP92dzh5BEfO3X/giphy.gif" />
   
  <br><br>
   -
