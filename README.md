@@ -5,7 +5,8 @@
 <img width="280" height="260" alt="Anthony Mackie as Sam Wilson in The Falcon and The Winter Soldier!" src="https://github.com/user-attachments/assets/e27ea8d8-3b87-47c2-b354-d2ee51031a6e" />
 
   <br><br>
-  ˚꒪ ♬‧꒰ა 𓂋 ໒꒱༝⁺.𝄞
+  -
   <br><br>
-  <sub><b>Heaven</b> knows that I <i>long</i> for you, &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <b>Every night,</b> <i>every night.</i></sub>
+  <sub>✩⁺˚ <b>Heaven</b> knows that I <i>long</i> for you, &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <b>Every night,</b> <i>every night.</i> ˚⁺✩</sub>
+
 </div>
