@@ -8,7 +8,7 @@
   <br><br>
 
 <img width="56" height="18" alt="2pcvdc" src="https://github.com/user-attachments/assets/050bd0bd-96e3-48ed-9fdb-522fba3036c6" />
-<img width="49" height="18" alt="13fot8" src="https://github.com/user-attachments/assets/02100ccb-5ea5-4e93-b297-2ff264dacff4" />
+<img width="52" height="18" alt="kzi493" src="https://github.com/user-attachments/assets/e1a74d02-8755-4333-8993-fc89dc03224e" />
 <img width="63" height="18" alt="sj7ot6" src="https://github.com/user-attachments/assets/7bbd23da-6caa-4682-9458-e147d1e29266" />
 
   <img width="45" align="absmiddle" src="YOUR_SMALL_CD_OR_RECORD_GIF_LINK" /> &nbsp;&nbsp; <sub>✩⁺˚ <b>Heaven</b> knows that I <i>long</i> for you, &nbsp;&nbsp;&nbsp;&nbsp; <b>Every night,</b> <i>every night.</i> ˚⁺✩</sub>
