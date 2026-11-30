@@ -7,5 +7,5 @@
   <sub>✩⁺˚ <b>Heaven</b> knows that I <i>long</i> for you, &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <b>Every night,</b> <i>every night.</i> ˚⁺✩</sub>
 <br><br>
  <img width="210" height="200" alt="sam wilson _ the falcon _ captain america _ mcu" src="https://github.com/user-attachments/assets/0eecb722-95a1-48b7-b4e8-973ad6d9fff2" />
-<img width="210" height="200" alt="<img width="736" height="736" alt="sam wilson_" src="https://github.com/user-attachments/assets/bd418d91-7e4d-4cb9-a05d-c9297dffacaf" />
+<img width="210" height="200" alt="sam wilson_" src="https://github.com/user-attachments/assets/bd418d91-7e4d-4cb9-a05d-c9297dffacaf" />
 
