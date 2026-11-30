@@ -1,6 +1,7 @@
 <div align="center">
 
-  <img src="https://giphy.com" width="100%" style="border-radius: 12px;" alt="Banner" />
+<img src="https://giphy.com" width="100%" style="border-radius: 12px;" alt="Banner" />
+
 
   <br><br>
 
