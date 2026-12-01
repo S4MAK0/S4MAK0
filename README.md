@@ -1,6 +1,6 @@
 <div align="center">
     <h3>꒰১ 𝑺𝑨𝑴𝑨𝑲𝑶 ໒꒱ </h3>
-    ᵈᵒⁿᵗ ᵇᵉ ˢᶜᵃʳᵉᵈ ᵗᵒ ᶦⁿᵗ ʷᶦᵗʰ ᵐᵉ ! ( m̲y̲ ̲u̲s̲e̲r̲ ̲h̲a̲s̲ ̲d̲n̲i̲ ̲i̲n̲ ̲i̲t̲. )
+    ᵈᵒⁿᵗ ᵇᵉ ˢᶜᵃʳᵉᵈ ᵗᵒ ᶦⁿᵗ ʷᶦᵗʰ ᵐᵉ ! ( ᵘⁿˡᵉˢˢ ᵐʸ ᵘˢᵉʳ ʰᵃˢ ᵈⁿᶦ ᶦⁿ ᶦᵗ. )
   <br><br>
  <img height="220" alt="sam wilson _ the falcon _ captain america _ mcu" src="https://github.com/user-attachments/assets/7d877103-03f4-4169-9796-f24c0a694550" />
 <br><br>
